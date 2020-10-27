@@ -9,5 +9,5 @@
 * [[搭配Asynchronous]]
 * [[unit test]]
 
-[[深入了解]]
+[[深入了解技術]]
 * [[Concurrency 和 Parallelism]]
