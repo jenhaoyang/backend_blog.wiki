@@ -10,4 +10,4 @@
 * [[unit test]]
 
 [[深入了解]]
-* [[Concurrency Parallelism]]
+* [[Concurrency 和 Parallelism]]
