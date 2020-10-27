@@ -6,5 +6,5 @@
 * [[WSGI]]
 > * [[gunicorn]]
 > * [[深入 gunicorn]]
-* [[多工]]
+* [[搭配Asynchronous]]
 * [[unit test]]
