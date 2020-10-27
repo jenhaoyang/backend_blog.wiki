@@ -8,3 +8,6 @@
 > * [[深入 gunicorn]]
 * [[搭配Asynchronous]]
 * [[unit test]]
+
+[[深入了解]]
+* [[Concurrency Parallelism]]
