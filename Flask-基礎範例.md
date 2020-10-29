@@ -8,13 +8,30 @@ ____static: 存放css檔的資料夾
 instance:這個資料夾不進行版控!!專門用來存放機敏資料，或是db資料  
 test:包含測試modules資料夾  
 
+# 環境變數與啟動Flask
+Linux或是Mac:
+export FLASK_APP=flask_project
+export FLASK_ENV=development
+flask run
+
+Windows cmd:
+set FLASK_APP=flask_project
+set FLASK_ENV=development
+flask run
+
 # 產生Flask實體
 Flask應用程式的核心就是Flask class的實體，所有的設定都會在這個class裡。為了顧及未來程式擴張，我們部會在global區建立Flask實體，我們將使用一個function產生flask實體，這個function我們將寫在flask_project底下的[\_\_init\_\_.py](https://github.com/jenhaoyang/backend_blog/blob/b993efc7e105128224cc1f6eff6a047985296e68/flask_simple_example/flask_project/__init__.py#L1)裡面
 
-#設定和存取Database
+
+
+# 設定和存取Database
 本範例使用SQLite, 對於大型程式, 選則其他資料庫的效能會比較好。
 ## 連接資料庫
-首先我們要跟資料庫連線，關於跟db的連線我們寫在[[db.py]]()裡面
+首先我們要跟資料庫連線，關於跟db的連線我們寫在[db.py]()裡面
+接下來我們需要建立table,table必須在程式第一次被啟動的時候建立，這裡我們用純SQL語法建立table並且寫在[schema.sql]()
+
+## 註冊close_db 和init_db_command function
+close_db 和init_db_command這兩個function必須告訴flask,否則不會被flask調用, 註冊方式我們寫在[db.py]()裡面
 
 
 
