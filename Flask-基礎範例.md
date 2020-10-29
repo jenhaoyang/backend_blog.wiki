@@ -11,9 +11,14 @@ test:包含測試modules資料夾
 # 產生Flask實體
 Flask應用程式的核心就是Flask class的實體，所有的設定都會在這個class裡。為了顧及未來程式擴張，我們部會在global區建立Flask實體，我們將使用一個function產生flask實體，這個function我們將寫在flask_project底下的[\_\_init\_\_.py](https://github.com/jenhaoyang/backend_blog/blob/b993efc7e105128224cc1f6eff6a047985296e68/flask_simple_example/flask_project/__init__.py#L1)裡面
 
+#設定和存取Database
+本範例使用SQLite, 對於大型程式, 選則其他資料庫的效能會比較好。
+## 連接資料庫
+首先我們要跟資料庫連線，關於跟db的連線我們寫在[[db.py]]()裡面
 
 
 
 參考  
 [pallets/flask](https://github.com/pallets/flask/tree/1.1.2/examples/tutorial)  
 [Flask tutorial](https://flask.palletsprojects.com/en/1.1.x/tutorial/layout/)
+[Flask 全域變數g](https://flask.palletsprojects.com/en/1.1.x/api/?highlight=g#flask.g)
