@@ -33,6 +33,8 @@ Flask應用程式的核心就是Flask class的實體，所有的設定都會在�
 ### 註冊close_db 和init_db_command function
 close_db 和init_db_command這兩個function必須告訴flask,否則不會被flask調用, 註冊方式我們寫在[db.py]()裡面
 
+### 執行init-db指令
+現在init-db指令已經被註冊，記得先設定環境變數FLASK_APP, FLASK_ENV，而且跟flask_project同一層資料夾，下flask init_db就可以初始化資料庫
 
 
 參考  
