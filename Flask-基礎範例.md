@@ -1,12 +1,15 @@
 # 規劃Flask檔案架構
 對於大型的Flask專案，將專案以packages來分類是個好方法(module:pythion程式檔 packages:放置module的資料夾)。  
 本專案結構如下:  
-flask_project: flask相關程式的資料夾  
-  |_templates: html檔  
-  |_static: css檔  
-test:包含測試modules資料夾  
+|_flask_project: flask相關程式的資料夾  
+|____templates: 存放html檔的資料夾  
+|____static: 存放css檔的資料夾  
+|  
+|_test:包含測試modules資料夾  
 
 # 產生Flask實體
+Flask應用程式的核心就是Flask class的實體，所有的設定都會在這個class裡。為了顧及未來程式擴張，我們部會在global區建立Flask實體，我們將使用一個function產生flask實體，這個function我們將寫在flask_project底下的[__init__.py](https://github.com/jenhaoyang/backend_blog/blob/b993efc7e105128224cc1f6eff6a047985296e68/flask_simple_example/flask_project/__init__.py#L1)裡面
+
 
 
 
