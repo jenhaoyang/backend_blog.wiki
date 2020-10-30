@@ -14,12 +14,12 @@ export FLASK_APP=flask_project
 export FLASK_ENV=development  
 flask run  
 
-# Host IP設定, 127.0.0.1與0.0.0.0差別
-
 ### Windows cmd:  
 set FLASK_APP=flask_project  
 set FLASK_ENV=development  
 flask run  
+
+### Host IP設定, 127.0.0.1與0.0.0.0差別
 
 # 產生Flask實體
 Flask應用程式的核心就是Flask class的實體，所有的設定都會在這個class裡。為了顧及未來程式擴張，我們部會在global區建立Flask實體，我們將使用一個function產生flask實體，這個function我們將寫在flask_project底下的[\_\_init\_\_.py](https://github.com/jenhaoyang/backend_blog/blob/b993efc7e105128224cc1f6eff6a047985296e68/flask_simple_example/flask_project/__init__.py#L1)裡面
