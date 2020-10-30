@@ -46,8 +46,10 @@ Blueprints是由一群相關的view function所組成，可以用來分類view f
 相較於之前view function直接註冊到flask app(也就是@app.route), blueprints的使用方法是view function註冊到blueprint之下，blueprint之後再註冊到flask app之下。  
 下面我們將用到兩個blueprint，一個用於 authentication functions([auth.py]())，另一個用於部落格貼文功能([]())。
 
-### 增加一個view到Blueprint之下
+### 增加view到Blueprint之下
 首先我們auth Blueprint新增一個註冊用的view function(在[auth.py]())，使用者會看到一個表單，將資料填寫後可以提交表單。表單會檢查使用者填入的資料，如果不合規定會顯示錯誤訊息並且要求使用者重填，成功則產生新的使用者並且進入登入的頁面
+
+之後我們新增登入 view，步驟跟註冊view類似
 
 
 
