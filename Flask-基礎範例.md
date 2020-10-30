@@ -14,6 +14,8 @@ export FLASK_APP=flask_project
 export FLASK_ENV=development  
 flask run  
 
+# Host IP設定, 127.0.0.1與0.0.0.0差別
+
 ### Windows cmd:  
 set FLASK_APP=flask_project  
 set FLASK_ENV=development  
