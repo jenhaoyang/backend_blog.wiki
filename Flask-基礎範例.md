@@ -54,11 +54,17 @@ Blueprints是由一群相關的view function所組成，可以用來分類view f
 ### 增加view到Blueprint之下
 首先我們auth Blueprint新增一個註冊用的view function(在[auth.py]())，使用者會看到一個表單，將資料填寫後可以提交表單。表單會檢查使用者填入的資料，如果不合規定會顯示錯誤訊息並且要求使用者重填，成功則產生新的使用者並且進入登入的頁面
 
-之後我們新增登入 view，步驟跟註冊view類似
+之後我們新增登入 view，步驟跟註冊view類似  
 
+# 編寫前端HTML:使用Template
+### 編寫每個網頁共同的HTML:Basic Layout
+網站的每一頁都有一些共同的地方，例如登入的使用者，利用Basic Layout讓每一頁都可以共用這些HTML，不必重複寫。編寫在[base.html]()  
 
+### 註冊頁面和登入頁面
+分別寫在[register.html](), [login.html]()
 
-
+# 編寫CSS:Static Files
+美化網站用的CSS將會放在static資料夾，編寫在[style.css]()
 
 
 參考  
