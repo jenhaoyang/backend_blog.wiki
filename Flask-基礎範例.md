@@ -1,9 +1,9 @@
 # 讓Flask專案可安裝化(建議在專案開始前就規劃使用)
 可安裝化表示你可以讓你的project像是安裝flask一樣用pip在你的python virtual environment安裝
 可安裝化有以下好處
-1.安裝化前你必須在flask的資料夾才能用flask或是python叫起你的flask專案，安裝化後flask和python可以在任何地方呼叫專案
-2.可以用wheel檔管理你的專案環境
-3.測試工具可以建立和專案隔離的環境
+1. 安裝化前你必須在flask的資料夾才能用flask或是python叫起你的flask專案，安裝化後flask和python可以在任何地方呼叫專案
+2. 可以用wheel檔管理你的專案環境
+3. 測試工具可以建立和專案隔離的環境
 
 
 # 規劃Flask檔案架構
