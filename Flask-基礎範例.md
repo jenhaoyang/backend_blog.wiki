@@ -56,6 +56,9 @@ Blueprints是由一群相關的view function所組成，可以用來分類view f
 
 之後我們新增登入 view，步驟跟註冊view類似  
 
+### Endpoints and URLs
+[Endpoints and URLs](https://flask.palletsprojects.com/en/1.1.x/tutorial/views/#endpoints-and-urls)
+
 # 編寫前端HTML:使用Template
 ### 編寫每個網頁共同的HTML:Basic Layout
 網站的每一頁都有一些共同的地方，例如登入的使用者，利用Basic Layout讓每一頁都可以共用這些HTML，不必重複寫。編寫在[base.html]()  
