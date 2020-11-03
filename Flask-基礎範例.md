@@ -19,6 +19,11 @@ set FLASK_APP=flask_project
 set FLASK_ENV=development  
 flask run  
 
+### Windows powershell:  
+$env:FLASK_APP = "hello"
+$env:FLASK_ENV=development  
+flask run 
+
 ### Host IP設定, 127.0.0.1與0.0.0.0差別
 
 # 產生Flask實體
