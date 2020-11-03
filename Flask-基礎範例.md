@@ -66,6 +66,9 @@ Blueprints是由一群相關的view function所組成，可以用來分類view f
 # 編寫CSS:Static Files
 美化網站用的CSS將會放在static資料夾，編寫在[style.css]()
 
+# Blog BluePrint
+定義部落格相關view function在[blog.py]()，和auth不同的是，部落格的url前面沒有前綴。由於其他頁面也有可能用到重新導向到index頁面，為了方便起見使用add_url_rule('/', endpoint='index')如此一來'/'就會直接導向到index頁面
+
 
 參考  
 [pallets/flask](https://github.com/pallets/flask/tree/1.1.2/examples/tutorial)  
