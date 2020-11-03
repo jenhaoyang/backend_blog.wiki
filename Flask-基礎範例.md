@@ -19,6 +19,8 @@ test:包含測試modules資料夾
 3. 測試工具可以建立和專案隔離的環境  
 [setup.py]()
 
+**_注意!!!:setup.py和MANIFEST.in要跟flask專案資料夾同一層，而不是在專案資夾裡免面_**
+
 # 環境變數與啟動Flask
 ### Linux或是Mac:  
 export FLASK_APP=flask_project  
