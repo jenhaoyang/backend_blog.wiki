@@ -72,6 +72,12 @@ Blueprints是由一群相關的view function所組成，可以用來分類view f
 # Blog BluePrint
 定義部落格相關view function在[blog.py]()，和auth不同的是，部落格的url前面沒有前綴。由於其他頁面也有可能用到重新導向到index頁面，為了方便起見使用add_url_rule('/', endpoint='index')如此一來'/'就會直接導向到index頁面
 
+### create
+跟register 很像。在create view function前面加上login_required 來檢查使用者已經登入
+
+### Update
+update和delete都會需要取得部落格文章，所以建立一個get_post來取得部落格文章避免程式重複。
+
 
 參考  
 [pallets/flask](https://github.com/pallets/flask/tree/1.1.2/examples/tutorial)  
