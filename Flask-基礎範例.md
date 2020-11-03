@@ -16,7 +16,8 @@ test:包含測試modules資料夾
 可安裝化有以下好處
 1. 安裝化前你必須在flask的資料夾才能用flask或是python叫起你的flask專案，安裝化後flask和python可以在任何地方呼叫專案
 2. 可以用wheel檔管理你的專案環境
-3. 測試工具可以建立和專案隔離的環境
+3. 測試工具可以建立和專案隔離的環境  
+[setup.py]()
 
 # 環境變數與啟動Flask
 ### Linux或是Mac:  
