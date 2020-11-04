@@ -97,6 +97,7 @@ update和delete都會需要取得部落格文章，所以建立一個get_post來
 
 ###Fixtures
 在conftest.py中，包含設定用的函式fitures，每一個測試都會用到他們。測試用的Python module會以test_為名稱開頭，測試function也會以test_為名稱開頭
+app這個fitures函式會產生flask實體並且將測試參數傳入
 
 參考  
 [pallets/flask](https://github.com/pallets/flask/tree/1.1.2/examples/tutorial)  
