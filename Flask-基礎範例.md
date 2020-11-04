@@ -91,7 +91,12 @@ Blueprints是由一群相關的view function所組成，可以用來分類view f
 ### Update
 update和delete都會需要取得部落格文章，所以建立一個get_post來取得部落格文章避免程式重複。
 
+# 撰寫測試程式
+**_注意!!!:雖然測試放在最後一節才講，但是未來應該邊開發邊寫測試程式_**  
+測試程式資料夾跟flask專案同一層，而不是在flask專案裡。建立一個[conftest.py]()來設定測試用的flask參數，以及[data.sql]()來建立測試用的資料庫
 
+###Fixtures
+在conftest.py中，包含設定用的函式fitures，每一個測試都會用到他們。測試用的Python module會以test_為名稱開頭，測試function也會以test_為名稱開頭
 
 參考  
 [pallets/flask](https://github.com/pallets/flask/tree/1.1.2/examples/tutorial)  
