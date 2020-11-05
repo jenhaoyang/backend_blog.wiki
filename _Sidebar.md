@@ -18,3 +18,6 @@ Docker
 Python
 * [[yield]]
 * [[pip]]
+
+Ubuntu
+* [[硬碟空間]]
