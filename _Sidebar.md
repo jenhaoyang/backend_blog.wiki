@@ -17,3 +17,4 @@ Docker
 
 Python
 * [[yield]]
+* [[pip]]
