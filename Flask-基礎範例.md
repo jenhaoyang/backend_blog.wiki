@@ -99,6 +99,31 @@ update和delete都會需要取得部落格文章，所以建立一個get_post來
 在conftest.py中，包含設定用的函式fitures，每一個測試都會用到他們。測試用的Python module會以test_為名稱開頭，測試function也會以test_為名稱開頭
 app這個fitures函式會產生flask實體並且將測試參數傳入
 
+# 部署
+### 建置與安裝
+當你想要部署你的應用程式時，你需要建立一個distribution file。Python目前標準的distribution 格式是wheel，附檔名.whl。首先先安裝wheel  
+pip install wheel  
+用Python 呼叫setup.py可以讓你有多的command line tool來處理build相關的事情。利用bdist_wheel來建立wheel distribution file。  
+隨後你會看到一個檔案在新生成的資料夾dist  
+dist/flaskBlog-1.0.0-py3-none-any.whl  
+複製這份文件到另一台機器上，建立新的virtualenv，使用pip 安裝  
+pip install flaskBlog-1.0.0-py3-none-any.whl  
+由於這是另一台機器所以你必須執行init-db來建立資料庫  
+flask如果發現自己被安裝(在非editable mode)會自動建立instance 資料夾在venv/var/flaskBlog-instance
+`
+set FLASK_APP=flaskBlog  
+flask init-db
+`
+### 設定Secret Key
+文章開始由提到SECRET_KEY應該是一段隨機的bytes，我們可以藉由下面的指令產生隨機bytes  
+`python -c 'import os; print(os.urandom(16))'`  
+在 instance folder建立config.py並且設定SECRET_KEY  
+`SECRET_KEY = b'_5#y2L"F4Q8z\n\xec]/'`
+
+### 執行Production Server
+在正式環境下不應該用flask run，我們可以使用其他WSGI server例如[gunicorn]()
+
+
 參考  
 [pallets/flask](https://github.com/pallets/flask/tree/1.1.2/examples/tutorial)  
 [Flask tutorial](https://flask.palletsprojects.com/en/1.1.x/tutorial/layout/)
