@@ -21,3 +21,4 @@ Python
 
 Ubuntu
 * [[硬碟空間]]
+* [[比cp更好用的rsync ]]
