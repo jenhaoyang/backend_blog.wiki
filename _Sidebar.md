@@ -2,6 +2,7 @@
   
 Flask
 * [[Flask 基礎範例]]
+* [[Flask SQLAlchemy MySQL]]
 * [[設定檔]]
 * [[WSGI]]
 > * [[gunicorn]]
