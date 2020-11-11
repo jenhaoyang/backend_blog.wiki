@@ -27,3 +27,6 @@ Ubuntu
 * [[比cp更好用的rsync ]]
 * [[emacs]]
 * [[screen 快捷鍵]]
+
+MySQL
+* [[MySQL 快捷鍵]]
