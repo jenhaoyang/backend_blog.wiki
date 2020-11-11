@@ -12,6 +12,7 @@ Flask
 
 深入了解技術
 * [[Concurrency 和 Parallelism]]
+* [[ 解決SQLAlchemy  Lost connection to MySQL]]
 
 Docker
 * [[設定時區]]
