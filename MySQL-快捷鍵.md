@@ -1,0 +1,2 @@
+參考:  
+https://websitesetup.org/wp-content/uploads/2020/04/MySQL-Cheat-Sheet-websitesetup.org_.pdf
