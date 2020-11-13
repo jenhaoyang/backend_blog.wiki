@@ -21,6 +21,7 @@ Docker
 
 Python
 * [[使用Celery進行非同步下載檔案]]
+* [[視覺化監看Celery狀態:Flower]]
 * [[Object serialization]]
 * [[yield]]
 * [[pip]]
