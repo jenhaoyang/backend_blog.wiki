@@ -20,6 +20,7 @@ Docker
 * [[縮小Docker Image體積]]
 
 Python
+* [[使用Celery]]
 * [[Object serialization]]
 * [[yield]]
 * [[pip]]
