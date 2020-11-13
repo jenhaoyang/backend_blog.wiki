@@ -20,7 +20,7 @@ Docker
 * [[縮小Docker Image體積]]
 
 Python
-* [[使用Celery]]
+* [[使用Celery進行非同步下載檔案]]
 * [[Object serialization]]
 * [[yield]]
 * [[pip]]
