@@ -26,6 +26,7 @@ Python
 * [[pip]]
 * [[使用Celery進行非同步下載檔案]]
 * [[視覺化監看Celery狀態:Flower]]
+* [[訊息列隊用於機器學習專案]]
 
 Ubuntu
 * [[硬碟空間]]
