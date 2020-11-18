@@ -20,11 +20,12 @@ Docker
 * [[縮小Docker Image體積]]
 
 Python
-* [[使用Celery進行非同步下載檔案]]
-* [[視覺化監看Celery狀態:Flower]]
+* [[使用Dramatiq進行非同步下載檔案]]
 * [[Object serialization]]
 * [[yield]]
 * [[pip]]
+* [[使用Celery進行非同步下載檔案]]
+* [[視覺化監看Celery狀態:Flower]]
 
 Ubuntu
 * [[硬碟空間]]
