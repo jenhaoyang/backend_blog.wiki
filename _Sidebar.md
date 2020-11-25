@@ -30,6 +30,7 @@ Python
 * [[視覺化監看Celery狀態:Flower]]
 * [[訊息列隊用於機器學習專案]]
 * [[理解__file__]]
+* [[exception]]
 
 Ubuntu
 * [[硬碟空間]]
