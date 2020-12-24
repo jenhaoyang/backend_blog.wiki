@@ -20,6 +20,7 @@ Docker
 * [[設定時區]]
 * [[刪除舊資料]]
 * [[縮小Docker Image體積]]
+* [[限制log大小]]
 
 Python
 * [[使用Dramatiq進行非同步下載檔案]]
