@@ -21,6 +21,7 @@ Docker
 * [[刪除舊資料]]
 * [[縮小Docker Image體積]]
 * [[限制log大小]]
+* [[temp file size]]
 
 Python
 * [[使用Dramatiq進行非同步下載檔案]]
