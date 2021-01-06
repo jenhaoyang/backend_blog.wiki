@@ -47,3 +47,6 @@ MySQL
 * [[MySQL 快捷鍵]]
 * [[用MariaDB Audit Plugin查看DB log]]
 * [[Ubuntu20 mysqlworkbench]]
+
+Django
+* [[migrate]]
