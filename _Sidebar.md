@@ -50,3 +50,4 @@ MySQL
 
 Django
 * [[migrate]]
+* [[config]]
