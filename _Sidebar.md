@@ -33,6 +33,7 @@ Python
 * [[訊息列隊用於機器學習專案]]
 * [[理解__file__]]
 * [[exception]]
+* [[Iterate Through a Dictionary]]
 
 Ubuntu
 * [[硬碟空間]]
