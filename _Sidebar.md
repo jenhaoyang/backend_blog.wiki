@@ -53,3 +53,4 @@ MySQL
 Django
 * [[migrate]]
 * [[config]]
+* [[class base view]]
