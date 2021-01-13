@@ -54,3 +54,6 @@ Django
 * [[migrate]]
 * [[config]]
 * [[class base view]]
+
+HTML
+* [[同一個form不同route]]
