@@ -1,3 +1,6 @@
 參考:  
+http://talks.nicklamuro.com/vim_tmux#vim-modes-cont  
+https://www.youtube.com/watch?v=gnupOrSEikQ  
+https://github.com/jarolrod/vim-python-ide  
 https://dev.to/shahinsha/how-to-make-vim-a-python-ide-best-ide-for-python-23e1  
 https://realpython.com/vim-and-python-a-match-made-in-heaven/  
