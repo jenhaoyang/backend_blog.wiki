@@ -57,3 +57,6 @@ Django
 
 HTML
 * [[同一個form不同route]]
+
+Vim
+* [[vim 開發 python]]
