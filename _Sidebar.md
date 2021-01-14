@@ -57,6 +57,7 @@ Django
 
 HTML
 * [[同一個form不同route]]
+* [[HTML form 沒有put delete method 怎麼辦？]]
 
 Vim
 * [[vim 開發 python]]
