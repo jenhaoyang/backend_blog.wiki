@@ -60,3 +60,6 @@ HTML
 
 Vim
 * [[vim 開發 python]]
+
+tmux
+* [[tmux設定]]
