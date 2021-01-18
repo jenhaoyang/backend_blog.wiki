@@ -1,5 +1,5 @@
 參考: 
-https://www.youtube.com/watch?v=s0Bimr1079A 
+https://www.youtube.com/watch?v=s0Bimr1079A  
 http://talks.nicklamuro.com/vim_tmux#vim-modes-cont  
 https://www.youtube.com/watch?v=gnupOrSEikQ  
 https://github.com/jarolrod/vim-python-ide  
