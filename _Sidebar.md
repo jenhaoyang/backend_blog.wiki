@@ -54,6 +54,7 @@ Django
 * [[migrate]]
 * [[config]]
 * [[class base view]]
+* [[separate developing and production setting]]
 
 HTML
 * [[同一個form不同route]]
