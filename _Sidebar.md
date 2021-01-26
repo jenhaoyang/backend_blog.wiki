@@ -41,6 +41,7 @@ Ubuntu
 * [[比cp更好用的rsync ]]
 * [[emacs]]
 * [[screen 快捷鍵]]
+* [[檔案權限]]
 
 SQLalchemy
 * [[scoped session 搭配flask ]]
