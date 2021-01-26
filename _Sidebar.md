@@ -23,6 +23,7 @@ Docker
 * [[限制log大小]]
 * [[temp file size]]
 * [[網路設定]]
+* [[volume]]
 
 Python
 * [[使用Dramatiq進行非同步下載檔案]]
