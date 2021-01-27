@@ -36,6 +36,7 @@ Python
 * [[理解__file__]]
 * [[exception]]
 * [[Iterate Through a Dictionary]]
+* [[pdb]]
 
 Ubuntu
 * [[硬碟空間]]
