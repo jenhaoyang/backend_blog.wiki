@@ -26,7 +26,7 @@ Docker
 * [[volume]]
 
 Python
-* [[專案檔案結構]]
+* [[專案檔案結構模板]]
 * [[使用Dramatiq進行非同步下載檔案]]
 * [[Object serialization]]
 * [[yield]]
