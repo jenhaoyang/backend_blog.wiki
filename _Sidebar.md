@@ -76,3 +76,6 @@ Socket
 
 git 
 * [[install git cz]]
+
+desigh
+* [[Sharding]]
