@@ -39,7 +39,7 @@ Python
 * [[exception]]
 * [[Iterate Through a Dictionary]]
 * [[pdb]]
-* [[ini設定檔]]
+* [[管理設定檔]]
 
 Ubuntu
 * [[硬碟空間]]
