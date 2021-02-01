@@ -5,6 +5,7 @@ FastAPI
   
 Flask
 * [[Flask 基礎範例]]
+* [[直接使用SQLAlchemy  和 Alembic]]
 * [[Flask SQLAlchemy MySQL]]
 * [[設定檔]]
 * [[WSGI]]
