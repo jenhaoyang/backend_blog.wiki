@@ -41,6 +41,7 @@ Python
 * [[Iterate Through a Dictionary]]
 * [[pdb]]
 * [[管理設定檔]]
+* [[profiling]]
 
 Ubuntu
 * [[硬碟空間]]
