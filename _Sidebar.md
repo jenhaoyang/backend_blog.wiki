@@ -42,6 +42,7 @@ Python
 * [[pdb]]
 * [[管理設定檔]]
 * [[profiling]]
+* [[lru_cache]]
 
 Ubuntu
 * [[硬碟空間]]
