@@ -1,3 +1,4 @@
+```
 {
   "terminal.integrated.shell.linux": "/usr/bin/tmux",
   "terminal.integrated.shellArgs.linux": [
@@ -7,6 +8,6 @@
     "main"
   ],
 }
-
+```  
 參考:  
 https://www.zdyn.net/system/hacks/2020/09/19/vscode-term-session.html  
