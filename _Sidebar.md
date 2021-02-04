@@ -50,6 +50,7 @@ Ubuntu
 * [[emacs]]
 * [[screen 快捷鍵]]
 * [[檔案權限]]
+* [[setting vnc server]]
 
 SQLalchemy
 * [[scoped session 搭配flask ]]
