@@ -1,2 +1,2 @@
 參考:  
-https://code.visualstudio.com/docs/editor/integrated-terminal  
+https://www.zdyn.net/system/hacks/2020/09/19/vscode-term-session.html  
