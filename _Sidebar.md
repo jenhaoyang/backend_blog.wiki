@@ -89,3 +89,4 @@ desigh
 
 IDE
 * [[vscode auto attach tmux session]]
+* [[move to emacs]]
