@@ -86,3 +86,6 @@ git
 
 desigh
 * [[Sharding]]
+
+IDE
+* [[vscode auto attach tmux session]]
