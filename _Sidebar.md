@@ -90,6 +90,7 @@ desigh
 IDE
 * [[vscode auto attach tmux session]]
 * [[move to emacs]]
+* [[vscode autocomplete設定]]
 
 Apache
 * [[Apache Django with Docker]]
