@@ -94,3 +94,6 @@ IDE
 
 Apache
 * [[Apache Django with Docker]]
+
+Screen
+* [[close all screen session]]
