@@ -51,6 +51,7 @@ Ubuntu
 * [[screen 快捷鍵]]
 * [[檔案權限]]
 * [[setting vnc server]]
+* [[check time zone]]
 
 SQLalchemy
 * [[scoped session 搭配flask ]]
