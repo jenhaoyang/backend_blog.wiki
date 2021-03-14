@@ -43,6 +43,7 @@ Python
 * [[管理設定檔]]
 * [[profiling]]
 * [[lru_cache]]
+* [[glob]]
 
 Ubuntu
 * [[硬碟空間]]
