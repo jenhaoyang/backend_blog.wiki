@@ -53,6 +53,7 @@ Ubuntu
 * [[檔案權限]]
 * [[setting vnc server]]
 * [[check time zone]]
+* [[關閉占用某port的process]]
 
 SQLalchemy
 * [[scoped session 搭配flask ]]
