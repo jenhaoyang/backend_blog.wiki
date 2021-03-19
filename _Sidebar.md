@@ -54,6 +54,7 @@ Ubuntu
 * [[setting vnc server]]
 * [[check time zone]]
 * [[關閉占用某port的process]]
+* [[系統監控工具]]
 
 SQLalchemy
 * [[scoped session 搭配flask ]]
@@ -108,3 +109,4 @@ Screen
 
 package
 * [[製作package]]
+
