@@ -123,4 +123,4 @@ package
 
 ELK
 * [[ELK 蒐集log]]
-
+* [[log structure]]
