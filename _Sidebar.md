@@ -30,6 +30,9 @@ Docker
 * [[刪除container network volume]]
 
 Python
+
+* [[製作package:增加非程式碼檔案]]
+* [[製作package]]
 * [[專案檔案結構模板]]
 * [[使用Dramatiq進行非同步下載檔案]]
 * [[Object serialization]]
@@ -118,8 +121,6 @@ Screen
 * [[Python]]
 * [[演算法]]
 
-package
-* [[製作package]]
 
 ELK
 * [[ELK 蒐集log]]
