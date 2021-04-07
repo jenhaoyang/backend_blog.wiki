@@ -52,6 +52,7 @@ Python
 * [[glob]]
 * [[發布套件到gitlab]]
 * [[ISO時間]]
+* [[使用FileInput進行文字替換]]
 
 Ubuntu
 * [[硬碟空間]]
