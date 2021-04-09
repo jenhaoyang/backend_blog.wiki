@@ -112,6 +112,7 @@ SSL
 
 Nginx
 * [[docker nginx tls設定]]
+* [[debug 方法]]
 
 Apache
 * [[Apache Django with Docker]]
