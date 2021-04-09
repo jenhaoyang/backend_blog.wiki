@@ -1,4 +1,5 @@
 範例:  
+```
 upstream django_app {
     server web:443;
 }
@@ -27,6 +28,7 @@ server {
 
     add_header Strict-Transport-Security "max-age=31536000" always;
 }
+```
 
 參考：  
 https://medium.com/@cloudcleric/deploying-a-django-application-in-docker-with-nginx-beeed45bebb8  
