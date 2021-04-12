@@ -1,0 +1,3 @@
+參考:  
+https://ithelp.ithome.com.tw/articles/10199408  
+回呼地獄範例  https://iximiuz.com/en/posts/from-callback-hell-to-async-await-heaven/
