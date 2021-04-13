@@ -124,6 +124,9 @@ Apache
 Screen
 * [[close all screen session]]
 
+git
+* [[停止追蹤檔案]]
+
 書籍
 * [[Python]]
 * [[演算法]]
