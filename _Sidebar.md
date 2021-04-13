@@ -54,6 +54,7 @@ Python
 * [[ISO時間]]
 * [[使用FileInput進行文字替換]]
 * [[asyncio]]
+* [[coroutine]]
 
 Ubuntu
 * [[硬碟空間]]
