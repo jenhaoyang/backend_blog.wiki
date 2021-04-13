@@ -56,6 +56,9 @@ Python
 * [[asyncio]]
 * [[coroutine]]
 
+Jupyter
+* [[設定notebook字體]]
+
 Ubuntu
 * [[硬碟空間]]
 * [[比cp更好用的rsync ]]
