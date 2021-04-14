@@ -59,6 +59,7 @@ Python
 
 Celery
 * [[設定celery retry隨次數越時間越長]]
+* [[增加自訂的logger handler]]
 
 Jupyter
 * [[設定notebook字體]]
