@@ -25,7 +25,7 @@ manual configuration of all logging you currently have to listen to the setup_lo
 
     @celery.signals.setup_logging.connect
     def on_celery_setup_logging(**kwargs):
-        pass
+        #取代原本的handler...
 ```
 
 參考：  
