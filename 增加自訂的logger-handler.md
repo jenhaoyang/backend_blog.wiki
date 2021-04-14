@@ -17,7 +17,7 @@ def setup_logstash_logger(logger, *args, **kwargs):
     logger.addHandler(handler)
 ```
 
-如果要取代吊原本的handler則
+如果要取代原本的handler則
 
 manual configuration of all logging you currently have to listen to the setup_logging signal:
 ```
