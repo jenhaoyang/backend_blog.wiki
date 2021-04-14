@@ -56,6 +56,9 @@ Python
 * [[asyncio]]
 * [[coroutine]]
 
+Celery
+* [[設定celery retry隨次數越時間越長]]
+
 Jupyter
 * [[設定notebook字體]]
 
