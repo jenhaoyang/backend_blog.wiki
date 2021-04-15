@@ -56,6 +56,7 @@ Python
 * [[asyncio]]
 * [[coroutine]]
 * [[telegram error handler]]
+* [[Concurrency vs. Parallelism]]
 
 Celery
 * [[設定celery retry隨次數越時間越長]]
