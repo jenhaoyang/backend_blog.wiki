@@ -78,6 +78,9 @@ Ubuntu
 SQLalchemy
 * [[scoped session 搭配flask ]]
 
+pymysql
+* [[mysql timeout重連]]
+
 MySQL
 * [[MySQL 快捷鍵]]
 * [[用MariaDB Audit Plugin查看DB log]]
