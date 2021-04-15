@@ -152,5 +152,5 @@ ELK
 * [[微服務]]
 
 vscode
-* [[export extention list]]
+* [[export extension list]]
 
