@@ -58,6 +58,9 @@ Python
 * [[telegram error handler]]
 * [[Concurrency vs. Parallelism]]
 
+profiling
+* [[asyncio 應用於AI 偵測]]
+
 Celery
 * [[設定celery retry隨次數越時間越長]]
 * [[增加自訂的logger handler]]
