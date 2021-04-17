@@ -57,6 +57,7 @@ Python
 * [[coroutine]]
 * [[telegram error handler]]
 * [[Concurrency vs. Parallelism]]
+* [[Exception 資訊]]
 
 profiling
 * [[asyncio 應用於AI 偵測]]
