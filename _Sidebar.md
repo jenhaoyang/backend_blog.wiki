@@ -122,6 +122,7 @@ Socket
 git 
 * [[install git cz]]
 * [[停止追蹤檔案]]
+* [[insufficient permission for adding an object]]
 
 
 
