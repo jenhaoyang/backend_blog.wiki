@@ -121,6 +121,9 @@ Socket
 
 git 
 * [[install git cz]]
+* [[停止追蹤檔案]]
+
+
 
 desigh
 * [[Sharding]]
@@ -144,8 +147,6 @@ Apache
 Screen
 * [[close all screen session]]
 
-git
-* [[停止追蹤檔案]]
 
 書籍
 * [[Python]]
