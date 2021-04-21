@@ -62,6 +62,7 @@ Python
 * [[telegram error handler]]
 * [[Concurrency vs. Parallelism]]
 * [[Exception 資訊]]
+* [[return self的用意]]
 
 profiling
 * [[asyncio 應用於AI 偵測]]
