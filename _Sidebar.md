@@ -66,6 +66,7 @@ Python
 
 非同步處理，平行處理
 * [[asyncio 範例]]
+* [[asyncio 文件]]
 
 profiling
 * [[asyncio 應用於AI 偵測]]
