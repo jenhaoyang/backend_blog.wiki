@@ -64,6 +64,9 @@ Python
 * [[Exception 資訊]]
 * [[return self的用意]]
 
+非同步處理，平行處理
+* [[asyncio 範例]]
+
 profiling
 * [[asyncio 應用於AI 偵測]]
 
