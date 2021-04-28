@@ -80,7 +80,7 @@ profiling
 Celery
 * [[設定celery retry隨次數越時間越長]]
 * [[增加自訂的logger handler]]
-* [[perodic task with Django]]
+* [[periodic task with Django]]
 
 Jupyter
 * [[設定notebook字體]]
