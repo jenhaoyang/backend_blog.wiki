@@ -5,5 +5,6 @@
 
 
 參考:  
+https://vitux.com/ubuntu-command-line-trash-bin/
 https://www.commandlinefu.com/commands/view/10118/disable-rm-use-trash-instead  
 https://ubuntuqa.com/zh-tw/article/10666.html  
