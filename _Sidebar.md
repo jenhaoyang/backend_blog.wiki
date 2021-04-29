@@ -34,6 +34,7 @@ Docker
 
 Docker Compose
 * [[keep container running]]
+* [[docker compose 啟用gpu]]
 
 Python
 * [[了解GIL]]
