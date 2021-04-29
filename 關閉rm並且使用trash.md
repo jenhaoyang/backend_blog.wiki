@@ -1,4 +1,4 @@
-關閉rm
+關閉rm  
 ``alias rm='echo "rm is disabled, use trash or /bin/rm instead."'``  
 安裝trash  
 ``sudo apt-get install trash-cli``
