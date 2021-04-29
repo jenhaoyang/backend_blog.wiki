@@ -95,6 +95,7 @@ Ubuntu
 * [[check time zone]]
 * [[關閉占用某port的process]]
 * [[系統監控工具]]
+* [[關閉rm並且使用trash]]
 
 SQLalchemy
 * [[scoped session 搭配flask ]]
