@@ -66,6 +66,9 @@ Python
 * [[Exception 資訊]]
 * [[return self的用意]]
 
+Pytest
+* [[pytest]]
+
 非同步處理，平行處理
 * [[asyncio 範例]]
 * [[asyncio 文件]]
