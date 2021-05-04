@@ -38,6 +38,7 @@ Docker Compose
 * [[docker compose 啟用gpu]]
 
 Python
+* [[Python Standard Library]]
 * [[了解GIL]]
 * [[製作package:增加非程式碼檔案]]
 * [[製作package]]
