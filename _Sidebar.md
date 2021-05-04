@@ -68,8 +68,9 @@ Python
 * [[Exception 資訊]]
 * [[return self的用意]]
 
-Pytest
+測試
 * [[pytest]]
+* [[mock server]]
 
 非同步處理，平行處理
 * [[asyncio 範例]]
