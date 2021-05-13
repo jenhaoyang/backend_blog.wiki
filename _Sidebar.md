@@ -88,6 +88,7 @@ Celery
 * [[設定celery retry隨次數越時間越長]]
 * [[增加自訂的logger handler]]
 * [[periodic task with Django]]
+* [[中文手冊]]
 
 Jupyter
 * [[設定notebook字體]]
