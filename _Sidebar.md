@@ -15,6 +15,7 @@ Flask
 > * [[深入 gunicorn]]
 * [[搭配Asynchronous]]
 * [[unit test]]
+* [[非同步範例]]
 
 深入了解技術
 * [[Concurrency 和 Parallelism]]
