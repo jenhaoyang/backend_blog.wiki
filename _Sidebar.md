@@ -145,7 +145,7 @@ git
 * [[install git cz]]
 * [[停止追蹤檔案]]
 * [[insufficient permission for adding an object]]
-
+* [[顯示所有commit 包含遺失的]]
 
 
 desigh
