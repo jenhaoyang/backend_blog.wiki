@@ -128,6 +128,7 @@ Django
 * [[背景工作]]
 * [[Django Celery]]
 * [[migration 失敗解決]]
+* [[RuntimeWarning: DateTimeField received a naive datetime]]
 
 HTML
 * [[同一個form不同route]]
