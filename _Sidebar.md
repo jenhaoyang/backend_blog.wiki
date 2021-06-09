@@ -107,6 +107,7 @@ Ubuntu
 * [[關閉占用某port的process]]
 * [[系統監控工具]]
 * [[關閉rm並且使用trash]]
+* [[空間不足無法升級軟體]]
 
 SQLalchemy
 * [[scoped session 搭配flask ]]
