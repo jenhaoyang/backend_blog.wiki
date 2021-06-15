@@ -45,3 +45,6 @@ CORS_ORIGIN_WHITELIST = (
 ```
 
 You are good to go now. Thanks for reading
+
+參考:  
+https://dzone.com/articles/how-to-fix-django-cors-error  
