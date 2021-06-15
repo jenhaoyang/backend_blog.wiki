@@ -131,6 +131,7 @@ Django
 * [[Django Celery]]
 * [[migration 失敗解決]]
 * [[RuntimeWarning: DateTimeField received a naive datetime]]
+* [[解決Access-Control-Allow-Origin header問題]]
 
 HTML
 * [[同一個form不同route]]
