@@ -75,6 +75,7 @@ Python
 測試
 * [[pytest]]
 * [[mock server]]
+* [[測試requests]]
 
 非同步處理，平行處理
 * [[asyncio 範例]]
