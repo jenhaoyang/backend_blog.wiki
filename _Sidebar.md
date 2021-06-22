@@ -111,6 +111,7 @@ Ubuntu
 * [[系統監控工具]]
 * [[關閉rm並且使用trash]]
 * [[空間不足無法升級軟體]]
+* [[查看資料夾佔用空間]]
 
 SQLalchemy
 * [[scoped session 搭配flask ]]
