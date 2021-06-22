@@ -32,4 +32,5 @@ server {
 
 參考：  
 https://medium.com/@cloudcleric/deploying-a-django-application-in-docker-with-nginx-beeed45bebb8  
-https://testdriven.io/blog/dockerizing-django-with-postgres-gunicorn-and-nginx/
+https://testdriven.io/blog/dockerizing-django-with-postgres-gunicorn-and-nginx/  
+https://github.com/charleshb417/blog-django-docker  
