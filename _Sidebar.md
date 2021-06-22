@@ -36,6 +36,7 @@ Docker
 * [[搬動windows docker的位置]]
 * [[使用Supervisor啟動多個應用程式]]
 * [[讓命令介面不再詢問使用者問題]]
+* [[.dockerignore 白名單]]
 
 Docker Compose
 * [[keep container running]]
