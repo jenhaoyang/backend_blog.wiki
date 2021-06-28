@@ -74,6 +74,7 @@ Python
 * [[Exception 資訊]]
 * [[return self的用意]]
 * [[記憶體管理]]
+* [[處理超大list]]
 
 測試
 * [[pytest]]
