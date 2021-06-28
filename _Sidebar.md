@@ -73,6 +73,7 @@ Python
 * [[Concurrency vs. Parallelism]]
 * [[Exception 資訊]]
 * [[return self的用意]]
+* [[記憶體管理]]
 
 測試
 * [[pytest]]
