@@ -75,6 +75,7 @@ Python
 * [[return self的用意]]
 * [[記憶體管理]]
 * [[處理超大list]]
+* [[retry函式庫]]
 
 測試
 * [[pytest]]
