@@ -209,6 +209,7 @@ javascript
 * [[pyppeteer]]
 * [[爬蟲教學]]
 * [[aiohttp限制併發量]]
+* [[解決aiohttp消耗大量記憶體]]
 
 Selenium 
 * [[使用docker-compose]]
