@@ -216,5 +216,8 @@ javascript
 Selenium 
 * [[使用docker-compose]]
 
+pytest
+* [[顯示原本print文字]]
+
 工具
 * [[計算程式行數]]
