@@ -220,5 +220,8 @@ Selenium
 pytest
 * [[顯示原本print文字]]
 
+HTTP
+* [[POST request 變成GET]]
+
 工具
 * [[計算程式行數]]
