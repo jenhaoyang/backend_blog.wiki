@@ -93,6 +93,7 @@ Python
 * [[Threading]]
 * [[Debugging with asyncio]]
 * [[asyncio with multi-threading]]
+* [[多執行緒印出錯誤訊息]]
 
 profiling
 * [[asyncio 應用於AI 偵測]]
