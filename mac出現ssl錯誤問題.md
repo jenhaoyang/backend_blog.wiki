@@ -10,3 +10,4 @@ Python 3.6 on MacOS uses an embedded version of OpenSSL, which does not use the 
 
 參考:  
 https://stackoverflow.com/a/41692664  
+https://bugs.python.org/issue28150  
