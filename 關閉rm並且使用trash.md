@@ -1,3 +1,7 @@
+編輯bash alias  
+修改 ~/.bash_aliases  
+或是 ~/.bashrc  
+
 關閉rm  
 ``alias rm='echo "rm is disabled, use trash or /bin/rm instead."'``  
 安裝trash  
