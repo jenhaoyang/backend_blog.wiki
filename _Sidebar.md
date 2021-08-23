@@ -99,6 +99,7 @@ Python
 * [[多執行緒印出錯誤訊息]]
 * [[正確使用 asyncio ]]
 * [[多執行緒、多處理程序與非同步共用queue]]
+* [[多線程class 成員變數消失]]
 
 profiling
 * [[asyncio 應用於AI 偵測]]
