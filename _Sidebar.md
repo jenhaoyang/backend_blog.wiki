@@ -83,6 +83,7 @@ Python
 * [[測試自己的package]]
 * [[mac出現ssl錯誤問題]]
 * [[typehint 避免環狀import的方法]]
+* [[weak reference]]
 
 測試
 * [[pytest]]
