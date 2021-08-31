@@ -102,6 +102,7 @@ Python
 * [[多執行緒、多處理程序與非同步共用queue]]
 * [[多線程class 成員變數消失]]
 * [[多線程與ray比較]]
+* [[關閉thread]]
 
 profiling
 * [[asyncio 應用於AI 偵測]]
