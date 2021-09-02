@@ -176,6 +176,7 @@ git
 * [[insufficient permission for adding an object]]
 * [[顯示所有commit 包含遺失的]]
 * [[禁止直接commit到master branch]]
+* [[安裝github上面的zip]]
 
 
 desigh
