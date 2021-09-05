@@ -107,6 +107,7 @@ Python
 
 profiling
 * [[asyncio 應用於AI 偵測]]
+* [[圖形化執行時間]]
 
 Celery
 * [[設定celery retry隨次數越時間越長]]
