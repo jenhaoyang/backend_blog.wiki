@@ -46,6 +46,7 @@ Docker Compose
 * [[docker compose 啟用gpu]]
 
 Python
+* [[ubuntu 更改python預設版本]]
 * [[Python Standard Library]]
 * [[了解GIL]]
 * [[製作package:增加非程式碼檔案]]
