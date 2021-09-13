@@ -135,6 +135,7 @@ Ubuntu
 * [[查看資料夾佔用空間]]
 * [[關閉伺服器睡眠功能]]
 * [[遠端桌面]]
+* [[設定時區]]
 
 SQLalchemy
 * [[scoped session 搭配flask ]]
