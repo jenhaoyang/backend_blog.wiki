@@ -40,7 +40,7 @@ Docker
 * [[讓命令介面不再詢問使用者問題]]
 * [[.dockerignore 白名單]]
 * [[使用gunicorn時可以顯示ptint的文字]]
-* [[ubuntu 更改python預設版本]]
+* [[ubuntu 更改python預設版本以及pip的python版本]]
 
 Docker Compose
 * [[keep container running]]
