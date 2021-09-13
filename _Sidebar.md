@@ -40,13 +40,13 @@ Docker
 * [[讓命令介面不再詢問使用者問題]]
 * [[.dockerignore 白名單]]
 * [[使用gunicorn時可以顯示ptint的文字]]
+* [[ubuntu 更改python預設版本]]
 
 Docker Compose
 * [[keep container running]]
 * [[docker compose 啟用gpu]]
 
 Python
-* [[ubuntu 更改python預設版本]]
 * [[Python Standard Library]]
 * [[了解GIL]]
 * [[製作package:增加非程式碼檔案]]
