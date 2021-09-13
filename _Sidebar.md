@@ -24,7 +24,7 @@ Flask
 * [[ 解決SQLAlchemy  Lost connection to MySQL]]
 
 Docker
-* [[設定時區]]
+* [[docker設定container時區]]
 * [[刪除舊資料]]
 * [[縮小Docker Image體積]]
 * [[限制log大小]]
