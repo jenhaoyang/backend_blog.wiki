@@ -12,5 +12,6 @@ RUN python3.8 get-pip.py
 ```
 
 參考:  
-https://stackoverflow.com/a/63937181
+https://stackoverflow.com/questions/61717006/pip-for-python-3-8  
+https://stackoverflow.com/a/63937181  
 
