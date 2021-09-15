@@ -106,6 +106,7 @@ Python
 * [[多線程class 成員變數消失]]
 * [[多線程與ray比較]]
 * [[關閉thread]]
+* [[multiprocess 使用log]]
 
 profiling
 * [[asyncio 應用於AI 偵測]]
