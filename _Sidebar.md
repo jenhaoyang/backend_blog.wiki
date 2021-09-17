@@ -108,6 +108,7 @@ Python
 * [[關閉thread]]
 * [[multiprocess 使用log]]
 * [[在process開eventloop]]
+* [[asyncio 的三種情境]]
 
 profiling
 * [[asyncio 應用於AI 偵測]]
