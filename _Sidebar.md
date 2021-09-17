@@ -2,6 +2,9 @@
 * [[The Twelve-Factor App]]  
 * [[部落格收藏]]
 
+logging
+* [[logging yaml 範例]]
+
 FastAPI
 * [[官方基礎教學]]
 * [[response motion jpeg]]
