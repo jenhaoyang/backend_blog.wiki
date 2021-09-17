@@ -107,6 +107,7 @@ Python
 * [[多線程與ray比較]]
 * [[關閉thread]]
 * [[multiprocess 使用log]]
+* [[在process開eventloop]]
 
 profiling
 * [[asyncio 應用於AI 偵測]]
