@@ -10,7 +10,7 @@ def bright_side_of_death():
 try:
     lumberjack()
 except IndexError:
-    exc_type, exc_value, exc_traceback = sys.exc_info()
+    formatted_lines = traceback.format_exc().splitlines()
     error_string= "\n".join(formatted_lines[-3:])
     print(error_string)
 ```
