@@ -112,6 +112,7 @@ Python
 * [[multiprocess 使用log]]
 * [[在process開eventloop]]
 * [[asyncio 的三種情境]]
+* [[同步包裝成非同步]]
 
 profiling
 * [[asyncio 應用於AI 偵測]]
