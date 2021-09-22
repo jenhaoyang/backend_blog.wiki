@@ -11,7 +11,7 @@ try:
     lumberjack()
 except IndexError:
     formatted_lines = traceback.format_exc().splitlines()
-    logger.error(f"file {-3} function {-2} error: {formatted_lines[-1]}")
+    logger.error(f"file:{-3} function:{-2} error: {formatted_lines[-1]}")
 ```
 
 ```python
