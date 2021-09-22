@@ -1,4 +1,21 @@
 ```python
+import sys, traceback
+
+def lumberjack():
+    bright_side_of_death()
+
+def bright_side_of_death():
+    return tuple()[0]
+
+try:
+    lumberjack()
+except IndexError:
+    exc_type, exc_value, exc_traceback = sys.exc_info()
+    formatted_lines = traceback.format_exc().splitlines()
+    print(formatted_lines[-3:])
+```
+
+```python
 # -*- coding: utf-8 -*-
 
 import sys
