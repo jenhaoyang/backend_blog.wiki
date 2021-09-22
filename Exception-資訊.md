@@ -37,5 +37,6 @@ except Exception as e:
     print(errMsg)
 ```
 參考：  
+https://docs.python.org/3/library/traceback.html#traceback-examples  
 https://dotblogs.com.tw/caubekimo/2018/09/17/145733  
 https://www.jianshu.com/p/a8cb5375171a  
