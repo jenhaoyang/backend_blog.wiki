@@ -89,6 +89,7 @@ Python
 * [[mac出現ssl錯誤問題]]
 * [[typehint 避免環狀import的方法]]
 * [[weak reference]]
+* [[缺少MSVC的解法]]
 
 測試
 * [[pytest]]
