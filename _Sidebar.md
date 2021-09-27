@@ -190,6 +190,7 @@ git
 * [[禁止直接commit到master branch]]
 * [[安裝github上面的zip]]
 * [[指定git clone使用特定的ssh key]]
+* [[更換branch位置]]
 
 desigh
 * [[Sharding]]
