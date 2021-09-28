@@ -258,4 +258,7 @@ VScode
 * [[偵測資料夾下的.py檔]]
 
 Ansible  
-[[快速開始]]
+* [[快速開始]]
+
+Streaming
+* [[realtime streaming函式庫]]
