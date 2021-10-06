@@ -262,3 +262,6 @@ Ansible
 
 Streaming
 * [[realtime streaming函式庫]]
+
+Windows
+* [[將python包裝成service]]
