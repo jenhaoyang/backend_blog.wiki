@@ -268,3 +268,6 @@ Windows
 
 vscode
 * [[extension list]]
+
+bash  
+* [[bash語法]]
