@@ -265,3 +265,6 @@ Streaming
 
 Windows
 * [[將python包裝成service]]
+
+vscode
+* [[extenstion list]]
