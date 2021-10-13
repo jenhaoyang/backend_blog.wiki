@@ -259,6 +259,7 @@ VScode
 
 Ansible  
 * [[快速開始]]
+* [[控制windows設定]]
 
 Streaming
 * [[realtime streaming函式庫]]
