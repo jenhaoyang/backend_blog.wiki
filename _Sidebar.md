@@ -192,6 +192,7 @@ git
 * [[安裝github上面的zip]]
 * [[指定git clone使用特定的ssh key]]
 * [[更換branch位置]]
+* [[在bash顯示目前branch]]
 
 desigh
 * [[Sharding]]
