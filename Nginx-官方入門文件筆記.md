@@ -51,4 +51,24 @@ location / {
 }
 ```
 5.增加第二個location到server block
+```
+location /images/ {
+    root /data;
+}
+```
+6.
+以下為一個運行的config檔，我們可以連到本機的80port，http://localhost:80/就會出現我們的index.html，如果我們連到http://localhost/images/example.png ，就會出現放在/data/images底下的example.png
+```
+events {} #先加上去不然會報錯誤
+http {
+    server {
+        location / {
+            root /data/www;
+        }
+        location /images/ {
+            root /data;
+        }
+    }
+}
+```
 
