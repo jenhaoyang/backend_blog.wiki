@@ -23,7 +23,7 @@ block directives:以大括號{ } 包住一組指令，如果block directives裡�
 
 1. 在/data/www放index.html檔
 2. 在/data/images放一些圖片
-3. 打開設定檔，通常設定檔裡會有多個 _server_ blocks，並且以監聽的port和server name來區分來區隔，例如:
+3. 打開設定檔，通常設定檔裡會有多個 _server_ blocks，並且以監聽的port和server name來區分來區隔，例如:  
 ```
 server {
     listen      80;
@@ -43,3 +43,12 @@ server {
     ...
 }
 ```
+4.一旦nginx確定哪一台server處理這個request，他就會開始依照 _location_ 指令來指定URI，下面範例指定"/"到 "/data/www"，如果有多個開頭相似的location，nginx選擇最長的那個
+將以下location指令增加到我們自己建立的server block
+```
+location / {
+    root /data/www;
+}
+```
+5.增加第二個location到server block
+
