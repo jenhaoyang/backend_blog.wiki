@@ -279,3 +279,6 @@ bash
 
 文件
 *[[用sphinx自動生成文件]]
+
+github io架站
+* [[github action + Hugo]]
