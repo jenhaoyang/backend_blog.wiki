@@ -1,4 +1,5 @@
 參考:  
+https://stackoverflow.com/a/66354626  
 https://github.com/jiaaro/pydub  
 https://github.com/TomPrograms/Python-Voice-Chat/blob/master/client.py  
 https://github.com/dawntcherian/Google-speech-to-text-python-websocket-server-using-microphone-stream/blob/master/websocket_server.py  
