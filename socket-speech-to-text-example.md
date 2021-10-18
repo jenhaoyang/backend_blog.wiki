@@ -1,4 +1,5 @@
 參考:  
+https://shengyu7697.github.io/python-tcp-socket/  
 https://stackoverflow.com/a/66354626  
 https://github.com/jiaaro/pydub  
 https://github.com/TomPrograms/Python-Voice-Chat/blob/master/client.py  
