@@ -184,6 +184,7 @@ Socket
 * [[ 使用Jmeter測試socket性能]]
 * [[python socketio nginx 範例]]
 * [[flask socket io 範例]]
+* [[socket speech to text example]]
 
 git 
 * [[install git cz]]
