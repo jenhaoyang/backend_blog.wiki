@@ -146,6 +146,7 @@ Ubuntu
 * [[遠端桌面]]
 * [[設定時區]]
 * [[設定防火牆]]
+* [[資安設定]]
 
 SQLalchemy
 * [[scoped session 搭配flask ]]
