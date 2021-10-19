@@ -279,6 +279,7 @@ vscode
 
 bash  
 * [[bash語法]]
+* [[bash基礎]]
 
 文件
 *[[用sphinx自動生成文件]]
