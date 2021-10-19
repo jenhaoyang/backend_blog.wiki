@@ -145,6 +145,7 @@ Ubuntu
 * [[關閉伺服器睡眠功能]]
 * [[遠端桌面]]
 * [[設定時區]]
+* [[設定防火牆]]
 
 SQLalchemy
 * [[scoped session 搭配flask ]]
