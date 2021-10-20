@@ -130,6 +130,7 @@ Jupyter
 * [[設定notebook字體]]
 
 Ubuntu
+* [[ Linux Documentation Project Guides ]]
 * [[硬碟空間]]
 * [[比cp更好用的rsync ]]
 * [[emacs]]
