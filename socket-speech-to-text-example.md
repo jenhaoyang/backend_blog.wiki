@@ -1,4 +1,9 @@
 參考:  
+類似專案:  
+https://stackoverflow.com/questions/65361686/websockets-bridge-for-audio-stream-in-fastapi  
+
+
+
 https://shengyu7697.github.io/python-tcp-socket/  
 https://stackoverflow.com/a/66354626  
 https://github.com/jiaaro/pydub  
