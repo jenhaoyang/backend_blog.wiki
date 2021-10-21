@@ -199,6 +199,7 @@ git
 * [[指定git clone使用特定的ssh key]]
 * [[更換branch位置]]
 * [[在bash顯示目前branch]]
+* [[submodule]]
 
 desigh
 * [[Sharding]]
