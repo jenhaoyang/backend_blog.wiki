@@ -130,6 +130,7 @@ Jupyter
 * [[設定notebook字體]]
 
 Ubuntu
+* [[經由ssh通道使用遠端桌面]]
 * [[ Linux Documentation Project Guides ]]
 * [[硬碟空間]]
 * [[比cp更好用的rsync ]]
