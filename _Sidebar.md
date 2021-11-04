@@ -267,6 +267,7 @@ HTTP
 
 VScode
 * [[偵測資料夾下的.py檔]]
+* [[extension清單]]
 
 Ansible  
 * [[快速開始]]
