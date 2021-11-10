@@ -28,6 +28,11 @@ NameError: name 'math' is not defined
 這個例子可以發現pi被加到globel namespace了
 
 # Package
+```
+A Python module which can contain submodules or recursively, subpackages. Technically, a package is a Python module with an __path__ attribute.
+```
+在實務上，Package通常是一個資料夾，內含python檔或是其他資料夾，要建立packege必須在package資料夾裡建立一個__init__.py檔
+
 
 
 參考:  
