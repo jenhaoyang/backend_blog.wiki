@@ -33,6 +33,15 @@ A Python module which can contain submodules or recursively, subpackages. Techni
 ```
 在實務上，Package通常是一個資料夾，內含python檔或是其他資料夾，要建立packege必須在package資料夾裡建立一個__init__.py檔
 
+通常import package的時候，submodules和subpackages**不會被import**，不過我們可以利用__init__.py來import需要的submodules和subpackages。
+
+
+***
+* import module:  
+建立namespace並且將module底下的內容都import
+* import package:  
+建立namespace並且import __init__.py底下的內容，如果__init__.py為空則不import任何submodule或subpackage
+***
 
 
 參考:  
