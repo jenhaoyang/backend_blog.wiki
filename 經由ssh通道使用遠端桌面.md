@@ -5,7 +5,8 @@
 port=3389  
 port=tcp://.:3389  
 
-* port遠端:3389  local:5070  local:5070
+* port forwarding  
+遠端:3389  local:5070  local:5070
 
 參考:  
 http://c-nergy.be/blog/?p=14965  
