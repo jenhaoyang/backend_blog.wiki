@@ -293,6 +293,9 @@ bash
 github io架站
 * [[github action + Hugo]]
 
+SSH
+* [[port forwarding]]
+
 防火牆
 * [[需要開通的port]]  
 
