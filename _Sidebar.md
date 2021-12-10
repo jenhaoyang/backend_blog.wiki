@@ -51,6 +51,7 @@ Docker Compose
 * [[docker compose 啟用gpu]]
 
 Python
+* [[製作C library讓python 呼叫]]
 * [[logger dictConfig 範例]]
 * [[Python Standard Library]]
 * [[了解GIL]]
