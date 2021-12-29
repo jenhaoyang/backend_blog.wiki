@@ -151,6 +151,7 @@ Ubuntu
 * [[設定時區]]
 * [[設定防火牆]]
 * [[資安設定]]
+* [[清理快滿的/boot]]
 
 SQLalchemy
 * [[scoped session 搭配flask ]]
