@@ -153,6 +153,7 @@ Ubuntu
 * [[資安設定]]
 * [[清理快滿的/boot]]
 * [[清理舊檔案]]
+* [[自動清理/boot]]
 
 SQLalchemy
 * [[scoped session 搭配flask ]]
