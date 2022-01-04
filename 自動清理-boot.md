@@ -1,6 +1,12 @@
 editing /etc/apt/apt.conf.d/10periodic and changing:
+
+
 APT::Periodic::AutocleanInterval "0";
+
+
 to
+
+
 APT::Periodic::AutocleanInterval "7";
 
 
