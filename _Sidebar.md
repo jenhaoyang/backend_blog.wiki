@@ -158,6 +158,7 @@ Ubuntu
 
 SQLalchemy
 * [[scoped session 搭配flask ]]
+* [[connection pool]]
 
 pymysql
 * [[mysql timeout重連]]
