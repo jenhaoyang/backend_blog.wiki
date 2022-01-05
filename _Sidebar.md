@@ -154,6 +154,7 @@ Ubuntu
 * [[清理快滿的/boot]]
 * [[清理舊檔案]]
 * [[自動清理/boot]]
+* [[救回誤刪的檔案]]
 
 SQLalchemy
 * [[scoped session 搭配flask ]]
