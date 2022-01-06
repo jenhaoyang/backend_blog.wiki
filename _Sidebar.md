@@ -155,6 +155,7 @@ Ubuntu
 * [[清理舊檔案]]
 * [[自動清理/boot]]
 * [[救回誤刪的檔案]]
+* [[設定VNC server]]
 
 SQLalchemy
 * [[scoped session 搭配flask ]]
