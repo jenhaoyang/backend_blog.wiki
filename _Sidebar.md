@@ -316,3 +316,6 @@ Serverless
 
 OAuth
 * [[OAuth介紹]]
+
+Google cloud
+* [[自動部屬cloud function]]
