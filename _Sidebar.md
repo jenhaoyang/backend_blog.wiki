@@ -211,6 +211,7 @@ git
 * [[更換branch位置]]
 * [[在bash顯示目前branch]]
 * [[submodule]]
+* [[使用gpg簽署commit]]
 
 desigh
 * [[Sharding]]
