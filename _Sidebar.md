@@ -212,6 +212,7 @@ git
 * [[在bash顯示目前branch]]
 * [[submodule]]
 * [[使用gpg簽署commit]]
+* [[gpg無法使用cli輸入密碼的解法]]
 
 desigh
 * [[Sharding]]
