@@ -322,3 +322,4 @@ OAuth
 
 Google cloud
 * [[自動部屬cloud function]]
+* [[訓練資源]]
